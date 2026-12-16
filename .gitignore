@@ -3,3 +3,5 @@ sync_music.ps1
 *.bat
 ffmpeg.exe
 ffprobe.exe
+sync_music*.ps1
+update_music*.bat
